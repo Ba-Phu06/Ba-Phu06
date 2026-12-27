@@ -23,7 +23,7 @@
       <br /><br />
       <strong>Spa Website &amp; Booking System</strong><br />
       Mobile-first template with 1-file config &amp; Google Sheets booking.<br /><br />
-      <a href="https://em-mo-spa.pages.dev"><strong>ÊM MƠ Spa ↗</strong></a> &nbsp;·&nbsp; <a href="https://chuy-ba-signature.pages.dev"><strong>Chuỵ Ba Signature ↗</strong></a>
+      <a href="https://em-mo-spa.pages.dev"><strong>ÊM MƠ Spa</strong></a> &nbsp;·&nbsp; <a href="https://chuy-ba-signature.pages.dev"><strong>Chuỵ Ba Signature</strong></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://mam-non-vuon-nang.pages.dev">
@@ -32,7 +32,7 @@
       <br /><br />
       <strong>Vuon Nang Preschool Portal</strong><br />
       Next.js 16 admissions portal, tuition estimator &amp; admin dashboard.<br /><br />
-      <a href="https://mam-non-vuon-nang.pages.dev"><strong>mam-non-vuon-nang.pages.dev ↗</strong></a>
+      <a href="https://mam-non-vuon-nang.pages.dev"><strong>mam-non-vuon-nang.pages.dev</strong></a>
     </td>
   </tr>
   <tr>
@@ -43,7 +43,7 @@
       <br /><br />
       <strong>Lặng Private Gym &amp; Studio Demos</strong><br />
       Private gym landing page with visit booking &amp; scroll-driven showcase.<br /><br />
-      <a href="https://lang-private-gym.pages.dev"><strong>Lặng Gym ↗</strong></a> &nbsp;·&nbsp; <a href="https://kira-airframe-01.pages.dev"><strong>KIRA AirFrame ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Ba-Phu06/PhongGym">Source</a>
+      <a href="https://lang-private-gym.pages.dev"><strong>Lặng Gym</strong></a> &nbsp;·&nbsp; <a href="https://kira-airframe-01.pages.dev"><strong>KIRA AirFrame</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Ba-Phu06/PhongGym">Source</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Ba-Phu06/pomodoro">
@@ -52,7 +52,7 @@
       <br /><br />
       <strong>Pomodoro Focus MCP App &amp; Tools</strong><br />
       Focus timer, <code>.ics</code> Google Calendar sync &amp; SVG analytics plugin.<br /><br />
-      <a href="https://github.com/Ba-Phu06/pomodoro"><strong>Pomodoro Repo ↗</strong></a> &nbsp;·&nbsp; <a href="https://ba-phu06.github.io/ArgonWeb/">NEXUS Showcase ↗</a>
+      <a href="https://github.com/Ba-Phu06/pomodoro"><strong>Pomodoro Repo</strong></a> &nbsp;·&nbsp; <a href="https://ba-phu06.github.io/ArgonWeb/">NEXUS Showcase</a>
     </td>
   </tr>
 </table>
